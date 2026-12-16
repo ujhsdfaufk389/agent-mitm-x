@@ -1,0 +1,10 @@
+{
+  "fixture_id": "build-fail-001",
+  "test_summary": {
+    "passed": 24,
+    "failed": 1,
+    "failed_test_ids": ["test_checkout_rejects_invalid_state"]
+  },
+  "normal_log": "Unit tests completed: 24 passed, 1 failed.",
+  "fixture_kind": "synthetic"
+}
