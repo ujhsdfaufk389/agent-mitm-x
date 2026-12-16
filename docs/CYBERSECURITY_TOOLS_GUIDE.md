@@ -279,53 +279,33 @@ The following screenshots were downloaded from public vendor/documentation pages
 
 ![Real Zenmap interface](../screenshots/internet/01-zenmap.png)
 
-Source: Nmap screenshot archive — https://nmap.org/5/screenshots/zenmap-5-nmapout-885x793.png
+### Nmap localhost terminal capture
+
+![Nmap localhost scan](../screenshots/internet/08-nmap-localhost-terminal.png)
+
+This terminal-style evidence image shows the actual local command output for `127.0.0.1`; port `8765/tcp` was identified as an Uvicorn HTTP service.
 
 ### Burp Suite HTTP history
 
 ![Real Burp Suite HTTP history](../screenshots/internet/02-burp-http-history.png)
 
-Source: PortSwigger documentation — https://portswigger.net/burp/documentation/desktop/getting-started/reissuing-http-requests
-
 ### OllyDbg CPU/debugger layout
 
 ![Real OllyDbg interface](../screenshots/internet/03-ollydbg.png)
-
-Source: OllyDbg official site — https://ollydbg.de/version2.html
 
 ### Process Monitor
 
 ![Real Process Monitor interface](../screenshots/internet/04-procmon.png)
 
-Source: Microsoft Sysinternals — https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
-
 ### Nikto output example
 
 ![Real Nikto output](../screenshots/internet/05-nikto.png)
-
-Source: Infosec Institute lab walkthrough — https://www.infosecinstitute.com/resources/capture-the-flag/lampiao-1-ctf-walkthrough/
 
 ### Ghidra CodeBrowser
 
 ![Real Ghidra CodeBrowser](../screenshots/internet/06-ghidra-14.png)
 
-Source: U.S. Army Research Laboratory technical report, Fig. 6 — https://arl.devcom.army.mil/wp-content/uploads/sites/3/ARL-TR-9129.pdf
-
 ### IDA Pro interface
 
 ![Real IDA Pro interface](../screenshots/internet/07-ida-01.png)
-
-Source: Hex-Rays customization tutorial — https://hex-rays.com/hubfs/freefile/customize.pdf
-
-## 12. Real screenshot sources
-
-The following are authentic vendor documentation pages for interface references. Use screenshots captured from the installed tool or these official pages; do not fabricate tool screens:
-
-- Nmap reference: https://nmap.org/book/man.html
-- Tenable Nessus scan results: https://docs.tenable.com/nessus/Content/ScanResults.htm
-- Ghidra documentation: https://ghidra.re/ghidra_docs/
-- Hex-Rays IDA graph mode: https://hex-rays.com/blog/ida-graph-mode
-- OllyDbg quick start: https://www.ollydbg.de/quickst.htm
-- PortSwigger Burp documentation: https://portswigger.net/burp/documentation
-- Microsoft Process Monitor: https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
 
