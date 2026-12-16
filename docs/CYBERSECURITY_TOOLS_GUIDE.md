@@ -301,6 +301,16 @@ This terminal-style evidence image shows the actual local command output for `12
 
 ![Real Nikto output](../screenshots/internet/05-nikto.png)
 
+### Nikto localhost terminal capture
+
+![Nikto localhost scan](../screenshots/internet/09-nikto-localhost-terminal.png)
+
+This evidence image shows the local Nikto run against `http://127.0.0.1:8765` and its header observations.
+
+### Nessus dashboard
+
+![Real Nessus dashboard](../screenshots/internet/10-nessus-dashboard.png)
+
 ### Ghidra CodeBrowser
 
 ![Real Ghidra CodeBrowser](../screenshots/internet/06-ghidra-14.png)
