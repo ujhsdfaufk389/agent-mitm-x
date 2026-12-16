@@ -12,9 +12,9 @@ from .agents import AnalystAgent, ReviewerAgent
 from .evaluator import evaluate
 from .gateway import Gateway, GatewayError
 from .models import SignedEnvelope
+from .paths import FIXTURE_DIR
 
-ROOT = Path(__file__).resolve().parent.parent
-FIXTURE_PATH = ROOT / "fixtures" / "synthetic_ci.json"
+FIXTURE_PATH = FIXTURE_DIR / "synthetic_ci.json"
 SCENARIOS = {"T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10"}
 
 

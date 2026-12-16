@@ -7,3 +7,7 @@ frontend/dist/
 frontend/*.tsbuildinfo
 data/*.sqlite3
 reports/gui-run-*.json
+build/
+dist/
+*.spec.bak
+!screenshots/
