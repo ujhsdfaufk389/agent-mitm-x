@@ -271,7 +271,53 @@ Recommended remediation:
 Validation after remediation:
 ```
 
-## 11. Real screenshot sources
+## 11. Real interface screenshots
+
+The following screenshots were downloaded from public vendor/documentation pages. They are included as authentic interface references; the version and sample target shown in an image may differ from the local lab. The marked options in the text above are the recommended safe settings for the presentation demo.
+
+### Nmap / Zenmap
+
+![Real Zenmap interface](../screenshots/internet/01-zenmap.png)
+
+Source: Nmap screenshot archive — https://nmap.org/5/screenshots/zenmap-5-nmapout-885x793.png
+
+### Burp Suite HTTP history
+
+![Real Burp Suite HTTP history](../screenshots/internet/02-burp-http-history.png)
+
+Source: PortSwigger documentation — https://portswigger.net/burp/documentation/desktop/getting-started/reissuing-http-requests
+
+### OllyDbg CPU/debugger layout
+
+![Real OllyDbg interface](../screenshots/internet/03-ollydbg.png)
+
+Source: OllyDbg official site — https://ollydbg.de/version2.html
+
+### Process Monitor
+
+![Real Process Monitor interface](../screenshots/internet/04-procmon.png)
+
+Source: Microsoft Sysinternals — https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
+
+### Nikto output example
+
+![Real Nikto output](../screenshots/internet/05-nikto.png)
+
+Source: Infosec Institute lab walkthrough — https://www.infosecinstitute.com/resources/capture-the-flag/lampiao-1-ctf-walkthrough/
+
+### Ghidra CodeBrowser
+
+![Real Ghidra CodeBrowser](../screenshots/internet/06-ghidra-14.png)
+
+Source: U.S. Army Research Laboratory technical report, Fig. 6 — https://arl.devcom.army.mil/wp-content/uploads/sites/3/ARL-TR-9129.pdf
+
+### IDA Pro interface
+
+![Real IDA Pro interface](../screenshots/internet/07-ida-01.png)
+
+Source: Hex-Rays customization tutorial — https://hex-rays.com/hubfs/freefile/customize.pdf
+
+## 12. Real screenshot sources
 
 The following are authentic vendor documentation pages for interface references. Use screenshots captured from the installed tool or these official pages; do not fabricate tool screens:
 
