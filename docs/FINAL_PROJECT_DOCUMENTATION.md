@@ -129,17 +129,15 @@ The executable contains the backend, frontend build, and synthetic fixtures. It 
 
 ## 9. Screenshot Evidence
 
-Insert the supplied screenshots in this section before final submission:
-
 ### Screenshot 1 — Dashboard Home
 
-`screenshots/01-dashboard-home.png`
+![AGENT-MITM-X dashboard home](../screenshots/01-dashboard-home.png)
 
 *Caption: AGENT-MITM-X dashboard showing the local research lab and scenario controls.*
 
 ### Screenshot 2 — Experiment Result
 
-`screenshots/02-experiment-result.png`
+![AGENT-MITM-X experiment result](../screenshots/02-experiment-result.png)
 
 *Caption: Experiment result showing agent messages, gateway integrity status, and evaluator output.*
 
